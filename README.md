@@ -9,7 +9,7 @@ The original demos, architecture sketch, design notes and experiment images now 
 - [Architecture and API](https://github.com/Veer376/doot-agent/blob/main/docs/ARCHITECTURE.md)
 - [Browser-agent design history](https://github.com/Veer376/doot-agent/blob/main/docs/BROWSER_DESIGN.md)
 - [Web client source](https://github.com/Veer376/doot-agent-web)
-- [Website](https://www.dootagent.com)
+- [Website](https://veer376.github.io/doot-agent-web/)
 - [Contribute](https://github.com/Veer376/doot-agent/blob/main/CONTRIBUTING.md)
 
 This repository is retired and kept as an archive so existing links and its commit history remain available. Please open new backend issues and contributions in `doot-agent`.
